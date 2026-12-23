@@ -1,0 +1,1 @@
+Erzeugte Platzhalter von tools/gen-assets.ts (149 Bilder). Eigene/KI-Bilder ersetzen sie unter gleichem Namen (npm run bild); ersetzte Dateien (Sicherung unter public/erzeugt) ueberspringt npm run assets - nur mit --alles werden sie ueberschrieben.
