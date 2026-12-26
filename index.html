@@ -10,23 +10,8 @@
     <title>Kampf der Zeiten</title>
     <link rel="icon" type="image/png" href="/kampf-der-zeiten/favicon.png" />
     <link rel="apple-touch-icon" href="/kampf-der-zeiten/icon-192.png" />
-    <style>
-      @font-face { font-family: "Baloo 2"; font-weight: 400 800; font-style: normal; font-display: block; src: url("/kampf-der-zeiten/fonts/Baloo2-Variable.woff2") format("woff2"); }
-      html, body { margin: 0; padding: 0; background: #1c2833; height: 100%; overflow: hidden; touch-action: none; -webkit-user-select: none; user-select: none; }
-      #spiel { width: 100%; height: 100%; }
-      #spiel:fullscreen { background: #1c2833; }
-      /* Das Namensfeld ist das einzige echte HTML-Element: Text markieren und tippen muss dort erlaubt bleiben
-         (iOS sperrt sonst den Schreibzeiger, weil <body> user-select: none hat). */
-      #spiel input { -webkit-user-select: text; user-select: text; touch-action: manipulation; }
-      canvas { display: block; }
-      /* 3D-Welt unter der Spielfläche: füllt immer das ganze Fenster */
-      /* flow-root: sonst schiebt der Zentrier-Abstand der Phaser-Leinwand die ganze Bühne samt 3D-Bild nach unten */
-      #spiel { position: relative; display: flow-root; }
-      #spiel > canvas { position: relative; z-index: 1; }
-      #spiel > #welt3d { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; }
-      #spiel > div { z-index: 2; }
-    </style>
-    <script type="module" crossorigin src="/kampf-der-zeiten/assets/index-8tdIZ3Kp.js"></script>
+    <style>@font-face{font-family:"Baloo 2";font-weight:400 800;font-style:normal;font-display:block;src:url(/kampf-der-zeiten/fonts/Baloo2-Variable.woff2)format("woff2")}html,body{touch-action:none;-webkit-user-select:none;user-select:none;background:#1c2833;height:100%;margin:0;padding:0;overflow:hidden}#spiel{width:100%;height:100%}#spiel:fullscreen{background:#1c2833}#spiel input{-webkit-user-select:text;user-select:text;touch-action:manipulation}canvas{display:block}#spiel{display:flow-root;position:relative}#spiel>canvas{z-index:1;position:relative}#spiel>#welt3d{z-index:0;width:100%;height:100%;position:absolute;inset:0}#spiel>div{z-index:2}</style>
+    <script type="module" crossorigin src="/kampf-der-zeiten/assets/index-DVUl9838.js"></script>
   <link rel="manifest" href="/kampf-der-zeiten/manifest.webmanifest"></head>
   <body>
     <div id="spiel"></div>
